@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/readme-header.jpg" alt="medialibrary header" width="100%"></p>
+
 <p align="center"><img src="/art/socialcard.png" alt="Social Card of Laravel Media Library"></p>
 
 # Associate files with Eloquent models
